@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Elementos de la solución/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="WpfFrogAnimations/WpfFrogAnimations.csproj" />
+  <Project Path="WpfFrogGame/WpfFrogGame.csproj" Id="793d687d-0923-42d2-9c02-00131fd6fd1b" />
+</Solution>
